@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 323" width="1280" height="323" role="img" aria-labelledby="title">
+<title id="title">About · feat: exploring Platform Engineering and cloud-native infrastructure (Present) · chore: preparing for AWS certifications and CKA (2026) · feat: building DevSecOps pipelines and Kubernetes projects (2026) · init: started my journey in IT and infrastructure (2024)</title>
+<metadata>Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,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) format('woff2');font-weight:400}text{font-family:JB,monospace}
+@media (prefers-reduced-motion:no-preference){
+  .content{animation:content 12s ease-in-out infinite both}
+  .appear,.pixel,.flip,.drop,.draw,.noise,.streak,.letter{
+    animation:appear 12s ease-out var(--d,0ms) infinite both;
+    transform-box:fill-box;transform-origin:center
+  }
+  .pixel,.letter{animation-name:pixel}
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .draw{animation-name:draw;transform-origin:top}
+  .noise{animation-name:noise}
+  .streak{animation-name:streak}
+}
+@keyframes content{0%,100%{opacity:0}2%,87%{opacity:1}96%{opacity:0}}
+@keyframes appear{0%,1%{opacity:0}6%,85%{opacity:1}93%,100%{opacity:0}}
+@keyframes pixel{0%,1%{opacity:0}5%,84%{opacity:1;filter:brightness(1)}18%,26%{filter:brightness(1)}21%{filter:brightness(1.45)}92%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(.12)}6%,85%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(.95)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-12px)}5%,85%{opacity:1;transform:translateY(0)}93%,100%{opacity:0}}
+@keyframes draw{0%{transform:scaleY(0);opacity:0}13%,85%{transform:scaleY(1);opacity:1}93%,100%{opacity:0}}
+@keyframes noise{0%,2%{opacity:.8}14%,92%{opacity:.045}100%{opacity:.8}}
+@keyframes streak{0%,11%{opacity:0}15%,85%{opacity:1}94%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1278" height="321" rx="12" fill="#F0F6FC" stroke="#D0E0F0"/>
+<g class="content"><rect x="32" y="22" width="38" height="38" rx="6" fill="#DFEAF5" stroke="none"/><g color="#2563EB" transform="translate(41 31) scale(0.8333333333333334)"><path d="M6 5v14m1-6c7 0 10-2 10-8M3 2h6v5H3zM3 17h6v5H3zM14 2h6v5h-6z" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g><text x="86" y="50" font-size="26" fill="#10243A" text-anchor="start" font-weight="700" letter-spacing="0">About</text><path d="M188.5 41L1069.2 41" fill="none" stroke="#D0E0F0" stroke-width="1"/><text x="1247" y="46" font-size="15" fill="#56708B" text-anchor="end" font-weight="400" letter-spacing="0">$ git log --graph</text><g class="draw" style="--d:120ms"><path d="M45 128L45 272" fill="none" stroke="#6CA9EE" stroke-width="3"/></g><g class="appear" style="--d:110ms"><text x="184" y="93" font-size="15" fill="#2563EB" text-anchor="start" font-weight="400" letter-spacing="0">(HEAD -&gt; main)</text></g><g class="appear" style="--d:165ms"><rect x="39" y="122" width="12" height="12" rx="2" fill="#2563EB" stroke="#2563EB"/><text x="69" y="134" font-size="19" fill="#2563EB" text-anchor="start" font-weight="400" letter-spacing="0">ca614d5</text><text x="184" y="134" font-size="19" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">feat: exploring Platform Engineering and cloud-native infrastructure</text><text x="1241" y="134" font-size="18" fill="#56708B" text-anchor="end" font-weight="400" letter-spacing="0">Present</text></g><g class="appear" style="--d:440ms"><rect x="39" y="170" width="12" height="12" rx="2" fill="#F0F6FC" stroke="#2563EB"/><text x="69" y="182" font-size="19" fill="#2563EB" text-anchor="start" font-weight="400" letter-spacing="0">985896b</text><text x="184" y="182" font-size="19" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">chore: preparing for AWS certifications and CKA</text><text x="1241" y="182" font-size="18" fill="#56708B" text-anchor="end" font-weight="400" letter-spacing="0">2026</text></g><g class="appear" style="--d:715ms"><rect x="39" y="218" width="12" height="12" rx="2" fill="#F0F6FC" stroke="#2563EB"/><text x="69" y="230" font-size="19" fill="#2563EB" text-anchor="start" font-weight="400" letter-spacing="0">0f8613a</text><text x="184" y="230" font-size="19" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">feat: building DevSecOps pipelines and Kubernetes projects</text><text x="1241" y="230" font-size="18" fill="#56708B" text-anchor="end" font-weight="400" letter-spacing="0">2026</text></g><g class="appear" style="--d:990ms"><rect x="39" y="266" width="12" height="12" rx="2" fill="#F0F6FC" stroke="#2563EB"/><text x="69" y="278" font-size="19" fill="#2563EB" text-anchor="start" font-weight="400" letter-spacing="0">4ac7feb</text><text x="184" y="278" font-size="19" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">init: started my journey in IT and infrastructure</text><text x="1241" y="278" font-size="18" fill="#56708B" text-anchor="end" font-weight="400" letter-spacing="0">2024</text></g></g>
+</svg>

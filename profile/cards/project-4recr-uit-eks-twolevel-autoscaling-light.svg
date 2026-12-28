@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 247" width="1280" height="247" role="img" aria-labelledby="title">
+<title id="title">eks-twolevel-autoscaling · Two-level autoscaling for event-driven microservices on Amazon EKS using KEDA and Karpenter. · Python · Amazon EKS · KEDA · Karpenter</title>
+<metadata>Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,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) format('woff2');font-weight:400}text{font-family:JB,monospace}
+@media (prefers-reduced-motion:no-preference){
+  .content{animation:content 12s ease-in-out infinite both}
+  .appear,.pixel,.flip,.drop,.draw,.noise,.streak,.letter{
+    animation:appear 12s ease-out var(--d,0ms) infinite both;
+    transform-box:fill-box;transform-origin:center
+  }
+  .pixel,.letter{animation-name:pixel}
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .draw{animation-name:draw;transform-origin:top}
+  .noise{animation-name:noise}
+  .streak{animation-name:streak}
+}
+@keyframes content{0%,100%{opacity:0}2%,87%{opacity:1}96%{opacity:0}}
+@keyframes appear{0%,1%{opacity:0}6%,85%{opacity:1}93%,100%{opacity:0}}
+@keyframes pixel{0%,1%{opacity:0}5%,84%{opacity:1;filter:brightness(1)}18%,26%{filter:brightness(1)}21%{filter:brightness(1.45)}92%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(.12)}6%,85%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(.95)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-12px)}5%,85%{opacity:1;transform:translateY(0)}93%,100%{opacity:0}}
+@keyframes draw{0%{transform:scaleY(0);opacity:0}13%,85%{transform:scaleY(1);opacity:1}93%,100%{opacity:0}}
+@keyframes noise{0%,2%{opacity:.8}14%,92%{opacity:.045}100%{opacity:.8}}
+@keyframes streak{0%,11%{opacity:0}15%,85%{opacity:1}94%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1278" height="245" rx="12" fill="#F0F6FC" stroke="#D0E0F0"/>
+<g class="content"><g color="#2563EB" transform="translate(31 25) scale(1)"><path d="M5 3h14v18H6a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3m-1 13h13M8 7h5" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g><text x="69" y="44" font-size="17" fill="#56708B" text-anchor="start" font-weight="400" letter-spacing="0">4recr-uit / Featured</text><g color="#2563EB" transform="translate(1221 26) scale(1.0416666666666667)"><path d="M6 18 18 6M7 6h11v11" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g><text x="32" y="94" font-size="30" fill="#10243A" text-anchor="start" font-weight="700" letter-spacing="0">eks-twolevel-autoscaling</text><text x="33" y="136" font-size="19" fill="#56708B" text-anchor="start" font-weight="400" letter-spacing="0">Two-level autoscaling for event-driven microservices on Amazon EKS using</text><text x="33" y="163" font-size="19" fill="#56708B" text-anchor="start" font-weight="400" letter-spacing="0">KEDA and Karpenter.</text><rect x="33" y="199" width="127" height="29" rx="4" fill="#DFEAF5" stroke="none"/><text x="45" y="219" font-size="16" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">Amazon EKS</text><rect x="169" y="199" width="65.2" height="29" rx="4" fill="#DFEAF5" stroke="none"/><text x="181" y="219" font-size="16" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">KEDA</text><rect x="243.2" y="199" width="116.7" height="29" rx="4" fill="#DFEAF5" stroke="none"/><text x="255.2" y="219" font-size="16" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">Karpenter</text><rect x="1162.2" y="211" width="10" height="10" rx="5" fill="#2563EB" stroke="none"/><text x="1181.2" y="221" font-size="18" fill="#56708B" text-anchor="start" font-weight="400" letter-spacing="0">Python</text><g transform="translate(990 59.5)"><g class="appear" style="--d:0ms"><rect x="-11.5" y="52.5" width="23" height="23" rx="2" fill="#173A8F" stroke="none"/></g><path d="M0 64h41V35H81" fill="none" stroke="#6CA9EE" stroke-width="2"/><g class="appear" style="--d:200ms"><rect x="72.5" y="26.5" width="17" height="17" rx="2" fill="#2563EB" stroke="none"/></g><path d="M0 64h41V93H81" fill="none" stroke="#6CA9EE" stroke-width="2"/><g class="appear" style="--d:290ms"><rect x="72.5" y="84.5" width="17" height="17" rx="2" fill="#2563EB" stroke="none"/></g><path d="M81 35h41V18H162" fill="none" stroke="#6CA9EE" stroke-width="2"/><g class="appear" style="--d:400ms"><rect x="156.5" y="12.5" width="11" height="11" rx="2" fill="#2563EB" stroke="none"/></g><path d="M81 35h41V49H162" fill="none" stroke="#6CA9EE" stroke-width="2"/><g class="appear" style="--d:490ms"><rect x="156.5" y="43.5" width="11" height="11" rx="2" fill="#2563EB" stroke="none"/></g><path d="M81 93h41V79H162" fill="none" stroke="#6CA9EE" stroke-width="2"/><g class="appear" style="--d:580ms"><rect x="156.5" y="73.5" width="11" height="11" rx="2" fill="#2563EB" stroke="none"/></g><path d="M81 93h41V110H162" fill="none" stroke="#6CA9EE" stroke-width="2"/><g class="appear" style="--d:670ms"><rect x="156.5" y="104.5" width="11" height="11" rx="2" fill="#2563EB" stroke="none"/></g></g></g>
+</svg>

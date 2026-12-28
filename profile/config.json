@@ -1,0 +1,85 @@
+{
+  "username": "hdatuan",
+  "name": "HDATUAN",
+  "role": "DevOps Engineer | Cloud Engineer",
+  "roleLabel": "Aspiring",
+  "location": "Vietnam",
+  "university": "University of Information Technology, VNU-HCM",
+  "avatar": {
+    "source": "github",
+    "file": "profile/assets/hdatuan.png",
+    "crop": { "left": 0.06, "top": 0.09, "size": 0.88 }
+  },
+  "about": [
+    { "message": "feat: exploring Platform Engineering and cloud-native infrastructure", "date": "Present" },
+    { "message": "chore: preparing for AWS certifications and CKA", "date": "2026" },
+    { "message": "feat: building DevSecOps pipelines and Kubernetes projects", "date": "2026" },
+    { "message": "init: started my journey in IT and infrastructure", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "AWS", "icon": "amazonwebservices" },
+    { "name": "Terraform", "icon": "terraform" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Helm", "icon": "helm" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Jenkins", "icon": "jenkins" },
+    { "name": "Argo CD", "icon": "argo" },
+    { "name": "Prometheus", "icon": "prometheus" },
+    { "name": "Grafana", "icon": "grafana" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "Kafka", "icon": "apachekafka" },
+    { "name": "Ansible", "icon": "ansible" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "exam": "CLF-C02", "level": "Foundational",
+      "image": "aws-certified-cloud-practitioner.png",
+      "url": "https://www.credly.com/badges/59061af2-fdc6-4860-88e2-f29da077f552/public_url"
+    },
+    {
+      "name": "AWS Certified AI Practitioner",
+      "exam": "AIF-C01", "level": "Foundational",
+      "image": "aws-certified-ai-practitioner.png",
+      "url": "https://www.credly.com/badges/9dc36180-5dad-413a-a54b-0c27bc36ab35/public_url"
+    },
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "exam": "SAA-C03", "level": "Associate",
+      "image": "aws-certified-solutions-architect-associate.png",
+      "url": "https://www.credly.com/badges/e6b4672d-3989-422f-9564-3cf81f6c19b4/public_url"
+    }
+  ],
+  "projects": [
+    {
+      "name": "eks-twolevel-autoscaling",
+      "url": "https://github.com/4recr-uit/eks-twolevel-autoscaling",
+      "description": "Two-level autoscaling for event-driven microservices on Amazon EKS using KEDA and Karpenter.",
+      "status": null,
+      "featured": true,
+      "tags": ["Amazon EKS", "KEDA", "Karpenter"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/hdatuan" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/hdatuan/" },
+    { "name": "Email", "icon": "mail", "url": "mailto:hdatuaans496@gmail.com" },
+    { "name": "Portfolio", "icon": "web", "url": null }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F0F6FC", "border": "#D0E0F0", "text": "#10243A", "secondary": "#56708B", "accent": "#2563EB",
+      "squares": ["#DFEAF5", "#BAD9F7", "#6CA9EE", "#2563EB", "#173A8F"],
+      "ink": ["#102C68", "#173A8F", "#2456A8", "#397DCD", "#6CA9EE", "#AED2F6", "#DCEDFC"]
+    },
+    "dark": {
+      "card": "#0B1324", "border": "#294362", "text": "#E6EDF7", "secondary": "#9AAFCB", "accent": "#60A5FA",
+      "squares": ["#192C46", "#203F67", "#326CBA", "#3688DC", "#91C8FF"],
+      "ink": ["#CEEBFF", "#91C8FF", "#66AAF0", "#4289D3", "#2F63A2", "#204373", "#162F50"]
+    }
+  }
+}
