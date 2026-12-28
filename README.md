@@ -67,6 +67,27 @@
 </p>
 
 <p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg">
+  <img src="./profile/cards/stats-light.svg" alt="$ cat github-stats.json · GitHub stats, 2025-12-28 to 2026-12-28 · 425 commits, 53 prs, 0 issues, 0 stars, 13 repos" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg">
+  <img src="./profile/cards/languages-light.svg" alt="$ cat languages.json · Repository language sizes · Go 23%, Kotlin 22%, Python 17%, C# 14%, Other 24%" width="49%">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
+  <img src="./profile/cards/streak-light.svg" alt="$ cat contribution-streak.json · Contribution calendar and streaks · 2025-12-28 to 2026-12-28" width="100%">
+</picture>
+</p>
+
+<p align="center">
 <a href="https://github.com/hdatuan"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-github-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-github-light.svg">

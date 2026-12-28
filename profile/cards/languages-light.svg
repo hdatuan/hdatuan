@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 380" width="630" height="380" role="img" aria-labelledby="title">
+<title id="title">$ cat languages.json · Repository language sizes · Go 23%, Kotlin 22%, Python 17%, C# 14%, Other 24%</title>
+<metadata>Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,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) format('woff2');font-weight:400}text{font-family:JB,monospace}
+@media (prefers-reduced-motion:no-preference){
+  .content{animation:content 12s ease-in-out infinite both}
+  .appear,.pixel,.flip,.drop,.draw,.noise,.streak,.letter{
+    animation:appear 12s ease-out var(--d,0ms) infinite both;
+    transform-box:fill-box;transform-origin:center
+  }
+  .pixel,.letter{animation-name:pixel}
+  .flip{animation-name:flip}
+  .drop{animation-name:drop}
+  .draw{animation-name:draw;transform-origin:top}
+  .noise{animation-name:noise}
+  .streak{animation-name:streak}
+}
+@keyframes content{0%,100%{opacity:0}2%,87%{opacity:1}96%{opacity:0}}
+@keyframes appear{0%,1%{opacity:0}6%,85%{opacity:1}93%,100%{opacity:0}}
+@keyframes pixel{0%,1%{opacity:0}5%,84%{opacity:1;filter:brightness(1)}18%,26%{filter:brightness(1)}21%{filter:brightness(1.45)}92%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(.12)}6%,85%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(.95)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-12px)}5%,85%{opacity:1;transform:translateY(0)}93%,100%{opacity:0}}
+@keyframes draw{0%{transform:scaleY(0);opacity:0}13%,85%{transform:scaleY(1);opacity:1}93%,100%{opacity:0}}
+@keyframes noise{0%,2%{opacity:.8}14%,92%{opacity:.045}100%{opacity:.8}}
+@keyframes streak{0%,11%{opacity:0}15%,85%{opacity:1}94%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="628" height="378" rx="12" fill="#F0F6FC" stroke="#D0E0F0"/>
+<g class="content"><text x="32" y="50" font-size="26" fill="#10243A" text-anchor="start" font-weight="700" letter-spacing="0">$ cat languages.json</text><path d="M368 41L596 41" fill="none" stroke="#D0E0F0" stroke-width="1"/><text x="32" y="88" font-size="16" fill="#56708B" text-anchor="start" font-weight="400" letter-spacing="0">Repository language sizes by bytes</text><g class="pixel" style="--d:0ms"><rect x="34" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:13ms"><rect x="53" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:26ms"><rect x="72" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:39ms"><rect x="91" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:52ms"><rect x="110" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:65ms"><rect x="129" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:78ms"><rect x="148" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:91ms"><rect x="167" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:104ms"><rect x="186" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:117ms"><rect x="205" y="110" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:130ms"><rect x="34" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:143ms"><rect x="53" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:156ms"><rect x="72" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:169ms"><rect x="91" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:182ms"><rect x="110" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:195ms"><rect x="129" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:208ms"><rect x="148" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:221ms"><rect x="167" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:234ms"><rect x="186" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:247ms"><rect x="205" y="129" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:260ms"><rect x="34" y="148" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:273ms"><rect x="53" y="148" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><g class="pixel" style="--d:286ms"><rect x="72" y="148" width="16" height="16" rx="2" fill="#173A8F" stroke="none"/></g><rect x="257" y="125" width="12" height="12" rx="2" fill="#173A8F" stroke="none"/><text x="282" y="137" font-size="18" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">Go</text><text x="594" y="137" font-size="19" fill="#10243A" text-anchor="end" font-weight="700" letter-spacing="0">23%</text><g class="pixel" style="--d:299ms"><rect x="91" y="148" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:312ms"><rect x="110" y="148" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:325ms"><rect x="129" y="148" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:338ms"><rect x="148" y="148" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:351ms"><rect x="167" y="148" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:364ms"><rect x="186" y="148" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:377ms"><rect x="205" y="148" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:390ms"><rect x="34" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:403ms"><rect x="53" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:416ms"><rect x="72" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:429ms"><rect x="91" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:442ms"><rect x="110" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:455ms"><rect x="129" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:468ms"><rect x="148" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:481ms"><rect x="167" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:494ms"><rect x="186" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:507ms"><rect x="205" y="167" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:520ms"><rect x="34" y="186" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:533ms"><rect x="53" y="186" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:546ms"><rect x="72" y="186" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:559ms"><rect x="91" y="186" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><g class="pixel" style="--d:572ms"><rect x="110" y="186" width="16" height="16" rx="2" fill="#2563EB" stroke="none"/></g><rect x="257" y="159" width="12" height="12" rx="2" fill="#2563EB" stroke="none"/><text x="282" y="171" font-size="18" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">Kotlin</text><text x="594" y="171" font-size="19" fill="#10243A" text-anchor="end" font-weight="700" letter-spacing="0">22%</text><g class="pixel" style="--d:585ms"><rect x="129" y="186" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:598ms"><rect x="148" y="186" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:611ms"><rect x="167" y="186" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:624ms"><rect x="186" y="186" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:637ms"><rect x="205" y="186" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:650ms"><rect x="34" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:663ms"><rect x="53" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:676ms"><rect x="72" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:689ms"><rect x="91" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:702ms"><rect x="110" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:715ms"><rect x="129" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:728ms"><rect x="148" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:741ms"><rect x="167" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:754ms"><rect x="186" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:767ms"><rect x="205" y="205" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:780ms"><rect x="34" y="224" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><g class="pixel" style="--d:793ms"><rect x="53" y="224" width="16" height="16" rx="2" fill="#6CA9EE" stroke="none"/></g><rect x="257" y="193" width="12" height="12" rx="2" fill="#6CA9EE" stroke="none"/><text x="282" y="205" font-size="18" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">Python</text><text x="594" y="205" font-size="19" fill="#10243A" text-anchor="end" font-weight="700" letter-spacing="0">17%</text><g class="pixel" style="--d:806ms"><rect x="72" y="224" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:819ms"><rect x="91" y="224" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:832ms"><rect x="110" y="224" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:845ms"><rect x="129" y="224" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:858ms"><rect x="148" y="224" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:871ms"><rect x="167" y="224" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:884ms"><rect x="186" y="224" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:897ms"><rect x="205" y="224" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:910ms"><rect x="34" y="243" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:923ms"><rect x="53" y="243" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:936ms"><rect x="72" y="243" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:949ms"><rect x="91" y="243" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:962ms"><rect x="110" y="243" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><g class="pixel" style="--d:975ms"><rect x="129" y="243" width="16" height="16" rx="2" fill="#BAD9F7" stroke="none"/></g><rect x="257" y="227" width="12" height="12" rx="2" fill="#BAD9F7" stroke="none"/><text x="282" y="239" font-size="18" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">C#</text><text x="594" y="239" font-size="19" fill="#10243A" text-anchor="end" font-weight="700" letter-spacing="0">14%</text><g class="pixel" style="--d:988ms"><rect x="148" y="243" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1001ms"><rect x="167" y="243" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1014ms"><rect x="186" y="243" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1027ms"><rect x="205" y="243" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1040ms"><rect x="34" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1053ms"><rect x="53" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1066ms"><rect x="72" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1079ms"><rect x="91" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1092ms"><rect x="110" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1105ms"><rect x="129" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1118ms"><rect x="148" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1131ms"><rect x="167" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1144ms"><rect x="186" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1157ms"><rect x="205" y="262" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1170ms"><rect x="34" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1183ms"><rect x="53" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1196ms"><rect x="72" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1209ms"><rect x="91" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1222ms"><rect x="110" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1235ms"><rect x="129" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1248ms"><rect x="148" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1261ms"><rect x="167" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1274ms"><rect x="186" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><g class="pixel" style="--d:1287ms"><rect x="205" y="281" width="16" height="16" rx="2" fill="#56708B" stroke="none"/></g><rect x="257" y="261" width="12" height="12" rx="2" fill="#56708B" stroke="none"/><text x="282" y="273" font-size="18" fill="#10243A" text-anchor="start" font-weight="400" letter-spacing="0">Other</text><text x="594" y="273" font-size="19" fill="#10243A" text-anchor="end" font-weight="700" letter-spacing="0">24%</text><path d="M32 308L598 308" fill="none" stroke="#D0E0F0" stroke-width="1"/><text x="32" y="335" font-size="15" fill="#56708B" text-anchor="start" font-weight="400" letter-spacing="0">One square = 1% · rounded to whole squares</text><text x="32" y="359" font-size="15" fill="#56708B" text-anchor="start" font-weight="400" letter-spacing="0">Owned + recently contributed public repos, incl. forks</text></g>
+</svg>
