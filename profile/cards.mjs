@@ -101,8 +101,8 @@ export function stack(v, entries) {
     let tile = rect(x, y, size, size, v.c.stackTile, 13);
     const logoSize = tech.icon === 'amazonwebservices' || tech.icon === 'docker' ? 96 : 78;
     tile += stackLogo(tech.icon, x + (size - logoSize) / 2, y + (97 - logoSize) / 2, logoSize, logoSize, i);
-    tile += text(x + size / 2, y + 118, tech.name, Math.min(21, 131 / (.60 * tech.name.length)),
-      '#FFFFFF', { anchor: 'middle', bold: true });
+    tile += text(x + size / 2, y + 118, tech.name, Math.min(19, 131 / (.60 * tech.name.length)),
+      '#FFFFFF', { anchor: 'middle' });
     body += anim(tile, i / entries.length * 1450, 'flip');
   }
   return body;

@@ -17,8 +17,8 @@
   "location": "Vietnam",
   "university": "University of Information Technology, VNU-HCM",
   "avatar": {
-    "source": "github",
-    "file": "profile/assets/hdatuan.png",
+    "source": "local",
+    "file": "profile/assets/avt.png",
     "crop": { "left": 0.06, "top": 0.09, "size": 0.88 }
   },
   "about": [
