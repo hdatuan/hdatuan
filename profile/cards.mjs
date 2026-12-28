@@ -91,12 +91,11 @@ export function stack(v, entries) {
   for (const [i, tech] of entries.entries()) {
     const x = 35 + i % 8 * 153;
     const y = 81 + Math.floor(i / 8) * 153;
-    let tile = rect(x, y, size, size, c.card, 7, c.border);
-    tile += rect(x + 1, y + 1, size - 2, 4, c.squares[0], 1);
-    tile += rect(x + 36, y + 14, 67, 67, '#192C46', 7);
-    tile += icon(tech.icon, x + 46, y + 24, 47, '#FFFFFF');
-    tile += text(x + size / 2, y + 110, tech.name, Math.min(19, 130 / (.60 * tech.name.length)),
-      c.text, { anchor: 'middle', bold: true });
+    let tile = rect(x, y, size, size, '#192C46', 13);
+    const logoSize = 64;
+    tile += icon(tech.icon, x + (size - logoSize) / 2, y + 21, logoSize, '#FFFFFF');
+    tile += text(x + size / 2, y + 116, tech.name, Math.min(21, 131 / (.60 * tech.name.length)),
+      '#FFFFFF', { anchor: 'middle', bold: true });
     body += anim(tile, i / entries.length * 1450, 'flip');
   }
   return body;
