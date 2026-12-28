@@ -70,7 +70,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg">
-  <img src="./profile/cards/stats-light.svg" alt="$ cat github-stats.json · GitHub stats, 2025-12-28 to 2026-12-28 · 428 commits, 53 prs, 0 issues, 0 stars, 13 repos" width="49%">
+  <img src="./profile/cards/stats-light.svg" alt="$ cat github-stats.json · GitHub stats, 2025-12-28 to 2026-12-28 · 429 commits, 53 prs, 0 issues, 0 stars, 13 repos" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
