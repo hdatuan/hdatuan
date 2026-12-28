@@ -20,7 +20,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg">
-  <img src="./profile/cards/stack-light.svg" alt="$ ls tech-stack/ · Stack · AWS, Terraform, Docker, Kubernetes, Helm, GitHub Actions, Jenkins, Argo CD, Prometheus, Grafana, Python, Bash, Kafka, Ansible, Nginx, Linux" width="100%">
+  <img src="./profile/cards/stack-light.svg" alt="$ ls tech-stack/ · Stack · AWS, Terraform, Docker, Kubernetes, Helm, Actions, Jenkins, ArgoCD, Prometheus, Grafana, Python, Bash, Kafka, Ansible, Nginx, Linux" width="100%">
 </picture>
 </p>
 

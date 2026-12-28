@@ -54,7 +54,7 @@ export function mosaic(sample, x, y, size, palette) {
   const { resolution, cells } = sample;
   const groups = new Map();
   for (const cell of cells) {
-    const band = Math.floor((cell.x + cell.y * 0.30) / resolution * 40);
+    const band = Math.floor((cell.x + cell.y) / (resolution * 2) * 40);
     if (!groups.has(band)) groups.set(band, new Map());
     const shades = groups.get(band);
     const key = cell.tone + ':' + cell.alpha;

@@ -95,7 +95,6 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 <style>@font-face{font-family:JB;src:url(data:font/woff2;base64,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) format('woff2');font-weight:400}text{font-family:JB,monospace}
 @media (prefers-reduced-motion:no-preference){
-  .content{animation:content 12s ease-in-out infinite both}
   .appear,.pixel,.flip,.drop,.draw,.noise,.streak,.letter{
     animation:appear 12s ease-out var(--d,0ms) infinite both;
     transform-box:fill-box;transform-origin:center
@@ -108,13 +107,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
   .streak{animation-name:streak}
 }
 @keyframes content{0%,100%{opacity:0}2%,87%{opacity:1}96%{opacity:0}}
-@keyframes appear{0%,1%{opacity:0}6%,85%{opacity:1}93%,100%{opacity:0}}
-@keyframes pixel{0%,1%{opacity:0}5%,84%{opacity:1;filter:brightness(1)}18%,26%{filter:brightness(1)}21%{filter:brightness(1.45)}92%,100%{opacity:0}}
-@keyframes flip{0%{opacity:0;transform:scaleX(.12)}6%,85%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(.95)}}
-@keyframes drop{0%{opacity:0;transform:translateY(-12px)}5%,85%{opacity:1;transform:translateY(0)}93%,100%{opacity:0}}
-@keyframes draw{0%{transform:scaleY(0);opacity:0}13%,85%{transform:scaleY(1);opacity:1}93%,100%{opacity:0}}
-@keyframes noise{0%,2%{opacity:.8}14%,92%{opacity:.045}100%{opacity:.8}}
-@keyframes streak{0%,11%{opacity:0}15%,85%{opacity:1}94%,100%{opacity:0}}
+@keyframes appear{0%,100%{opacity:.25}5%,90%{opacity:1}97%{opacity:.25}}
+@keyframes pixel{0%,100%{opacity:.2;transform:scale(.8)}4%{opacity:1;transform:scale(1.08)}6%,90%{opacity:1;transform:scale(1)}97%{opacity:.2;transform:scale(.8)}}
+@keyframes flip{0%,100%{opacity:.25;transform:scaleX(.65)}5%{opacity:1;transform:scaleX(1.04)}7%,90%{opacity:1;transform:scaleX(1)}97%{opacity:.25;transform:scaleX(.65)}}
+@keyframes drop{0%,100%{opacity:.25;transform:translateY(-8px)}4%{opacity:1;transform:translateY(2px)}6%,90%{opacity:1;transform:translateY(0)}97%{opacity:.25;transform:translateY(-8px)}}
+@keyframes draw{0%,100%{transform:scaleY(.05);opacity:.3}14%,90%{transform:scaleY(1);opacity:1}97%{transform:scaleY(.05);opacity:.3}}
+@keyframes noise{0%,100%{opacity:.8}16%,90%{opacity:.045}97%{opacity:.8}}
+@keyframes streak{0%,100%{opacity:0}16%,90%{opacity:1}97%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <rect x="1" y="1" width="408" height="368" rx="12" fill="#07151C" stroke="#16404B"/>

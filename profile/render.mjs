@@ -72,8 +72,8 @@ if (cfg.projects.length) {
 if (data) {
   const shares = languageShares(data.languages);
   const labels = Object.entries(data.stats).map(([name, value]) => value + ' ' + name).join(', ');
-  const activity = [card('stats', 630, 380, `GitHub stats, ${data.from} to ${data.to} · ${labels}`, view => stats(view, data))];
-  if (shares.length) activity.push(card('languages', 630, 380,
+  const activity = [card('stats', 630, 315, `GitHub stats, ${data.from} to ${data.to} · ${labels}`, view => stats(view, data))];
+  if (shares.length) activity.push(card('languages', 630, 315,
     'Repository language sizes · ' + shares.map(s => s.name + ' ' + s.percent + '%').join(', '), view => languages(view, shares)));
   row(activity, 2);
   row([card('streak', 1280, 306, 'Contribution calendar and streaks · ' + data.from + ' to ' + data.to, view => streak(view, data))]);

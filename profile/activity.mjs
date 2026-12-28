@@ -56,16 +56,12 @@ export function stats(v, data) {
     body += line(x - 37, 263, x + 37, 263, c.border, 2);
     body += text(x, 291, label, 18, c.secondary, { anchor: 'middle' });
   }
-  body += line(32, 308, 598, 308, c.border);
-  body += text(32, 335, 'Stars on owned public repos · as of ' + data.to, 15, c.secondary);
-  body += text(32, 359, 'Repos = owned + recently contributed public repos', 15, c.secondary);
   return body;
 }
 
 export function languages(v, shares) {
   const { c, text } = v;
   let body = v.heading();
-  body += text(32, 88, 'Repository language sizes by bytes', 16, c.secondary);
   const palette = [c.squares[4], c.squares[3], c.squares[2], c.squares[1], c.secondary];
   let cell = 0;
   for (const [i, lang] of shares.entries()) {
@@ -78,9 +74,6 @@ export function languages(v, shares) {
     body += text(282, y, lang.name, Math.min(18, 218 / (.61 * lang.name.length)), c.text);
     body += text(594, y, lang.percent + '%', 19, c.text, { anchor: 'end', bold: true });
   }
-  body += line(32, 308, 598, 308, c.border);
-  body += text(32, 335, 'One square = 1% · rounded to whole squares', 15, c.secondary);
-  body += text(32, 359, 'Owned + recently contributed public repos, incl. forks', 15, c.secondary);
   return body;
 }
 

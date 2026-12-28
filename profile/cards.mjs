@@ -23,6 +23,7 @@ function pixelName(name, c) {
   const size = Math.min(20, 835 / cols);
   let noise = '';
   let letters = '';
+  let clip = '';
   for (let col = 0; col < cols; col++) {
     let pixels = '';
     for (let row = 0; row < 7; row++) {
@@ -33,11 +34,16 @@ function pixelName(name, c) {
       if (col % 6 < 5 && (glyphs[Math.floor(col / 6)][row] & (16 >> (col % 6)))) {
         const fill = row > 4 ? c.squares[3] : c.accent;
         pixels += rect(x, y, size * .82, size * .82, fill, 2);
+        clip += rect(x, y, size * .82, size * .82, '#fff', 2);
       }
     }
     if (pixels) letters += anim(pixels, 160 + col / cols * 1240, 'letter');
   }
-  return `<g opacity=".045" class="noise">${noise}</g>` + letters;
+  const span = cols * size;
+  const sweep = `<defs><clipPath id="name-clip">${clip}</clipPath><linearGradient id="name-glow"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<style>.name-sweep{opacity:0}@media (prefers-reduced-motion:no-preference){.name-sweep{animation:name-sweep 12s ease-in-out infinite}}@keyframes name-sweep{0%,20%{transform:translateX(0);opacity:0}22%{opacity:1}37%{transform:translateX(${span + 160}px);opacity:1}38%,100%{opacity:0}}</style>
+<g clip-path="url(#name-clip)"><rect class="name-sweep" x="-160" y="0" width="140" height="${size * 7}" fill="url(#name-glow)"/></g>`;
+  return `<g opacity=".045" class="noise">${noise}</g>` + letters + sweep;
 }
 
 function corners(x, y, w, h, color) {
@@ -59,8 +65,8 @@ export function header(v, config, avatar) {
   body += line(360, 99, 360, 382, c.border);
   body += moved(394, 106, pixelName(config.name, c) ?? text(0, 115, config.name, 90, c.accent, { bold: true }));
   body += anim(text(394, 294, [config.roleLabel, config.role].filter(Boolean).join(' '), 26, c.text, { bold: true }), 390);
-  body += anim(icon('school', 395, 324, 24, c.secondary) + text(433, 345, config.university, 20, c.secondary), 550);
-  body += anim(icon('pin', 395, 361, 22, c.secondary) + text(433, 379, config.location, 20, c.secondary), 710);
+  body += anim(text(395, 345, 'Education: ' + config.university, 20, c.secondary), 550);
+  body += anim(text(395, 379, 'Location: ' + config.location, 20, c.secondary), 710);
   return body;
 }
 
@@ -144,13 +150,13 @@ export function project(v, entry, layout) {
   const { c, text } = v;
   const flag = { completed: 'Completed', 'in-development': 'In development' }[entry.status] ?? entry.status;
   const owner = new URL(entry.url).pathname.split('/')[1];
-  let body = text(32, 44, [owner, entry.featured ? 'Featured' : null, flag].filter(Boolean).join(' / '), 17, c.secondary);
-  layout.name.forEach((label, i) => { body += text(32, 94 + i * 32, label, 30, c.text, { bold: true }); });
+  let body = anim(text(32, 44, [owner, entry.featured ? 'Featured' : null, flag].filter(Boolean).join(' / '), 17, c.secondary), 100);
+  layout.name.forEach((label, i) => { body += anim(text(32, 94 + i * 32, label, 30, c.text, { bold: true }), 260 + i * 100); });
   const descY = 136 + (layout.name.length - 1) * 32;
-  layout.description.forEach((label, i) => { body += text(33, descY + 27 * i, label, 19, c.secondary); });
-  for (const tag of layout.tags) {
+  layout.description.forEach((label, i) => { body += anim(text(33, descY + 27 * i, label, 19, c.secondary), 480 + i * 100); });
+  for (const [index, tag] of layout.tags.entries()) {
     const x = 33 + tag.x, y = layout.tagsY + 17 + tag.y;
-    body += rect(x, y, tag.width, 29, c.squares[0], 4) + text(x + 12, y + 20, tag.label, 16, c.text);
+    body += anim(rect(x, y, tag.width, 29, c.squares[0], 4) + text(x + 12, y + 20, tag.label, 16, c.text), 700 + index * 100);
   }
   return body;
 }
