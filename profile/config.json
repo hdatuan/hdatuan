@@ -81,16 +81,27 @@
     { "name": "Email", "icon": "mail", "url": "mailto:hdatuaans496@gmail.com" },
     { "name": "Portfolio", "icon": "web", "url": null }
   ],
+  "themeName": "Midnight Cyan",
   "colors": {
     "light": {
-      "card": "#F0F6FC", "border": "#D0E0F0", "text": "#10243A", "secondary": "#56708B", "accent": "#2563EB",
-      "squares": ["#DFEAF5", "#BAD9F7", "#6CA9EE", "#2563EB", "#173A8F"],
-      "ink": ["#102C68", "#173A8F", "#2456A8", "#397DCD", "#6CA9EE", "#AED2F6", "#DCEDFC"]
+      "stackTile": "#165466",
+      "card": "#EDF9FB",
+      "border": "#C6E9EF",
+      "text": "#12343B",
+      "secondary": "#47656D",
+      "accent": "#0891B2",
+      "squares": ["#D9F1F4", "#A8DDE5", "#55B8CA", "#0891B2", "#096277"],
+      "ink": ["#103F48", "#096277", "#117C90", "#2998AB", "#55B8CA", "#9BD4DE", "#D6F1F4"]
     },
     "dark": {
-      "card": "#0B1324", "border": "#294362", "text": "#E6EDF7", "secondary": "#9AAFCB", "accent": "#60A5FA",
-      "squares": ["#192C46", "#203F67", "#326CBA", "#3688DC", "#91C8FF"],
-      "ink": ["#CEEBFF", "#91C8FF", "#66AAF0", "#4289D3", "#2F63A2", "#204373", "#162F50"]
+      "stackTile": "#10252E",
+      "card": "#07151C",
+      "border": "#16404B",
+      "text": "#E2F7FA",
+      "secondary": "#A2C1C8",
+      "accent": "#22D3EE",
+      "squares": ["#112D36", "#164E63", "#0E7490", "#06B6D4", "#67E8F9"],
+      "ink": ["#CEF8FB", "#67E8F9", "#40CCD9", "#25A8BE", "#167B91", "#155161", "#10333E"]
     }
   }
 }

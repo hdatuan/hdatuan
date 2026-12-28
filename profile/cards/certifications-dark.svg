@@ -117,6 +117,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 @keyframes streak{0%,11%{opacity:0}15%,85%{opacity:1}94%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect x="1" y="1" width="1278" height="80" rx="12" fill="#0B1324" stroke="#294362"/>
-<g class="content"><g class="appear" style="--d:0ms"><text x="32" y="50" font-size="26" fill="#E6EDF7" text-anchor="start" font-weight="700" letter-spacing="0">$ ls certifications/</text><path d="M368 41L1246 41" fill="none" stroke="#294362" stroke-width="1"/></g></g>
+<rect x="1" y="1" width="1278" height="80" rx="12" fill="#07151C" stroke="#16404B"/>
+<g class="content"><g class="appear" style="--d:0ms"><text x="32" y="50" font-size="26" fill="#E2F7FA" text-anchor="start" font-weight="700" letter-spacing="0">$ ls certifications/</text><path d="M368 41L1246 41" fill="none" stroke="#16404B" stroke-width="1"/></g></g>
 </svg>

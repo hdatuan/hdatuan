@@ -92,11 +92,10 @@ export function stack(v, entries) {
   for (const [i, tech] of entries.entries()) {
     const x = 35 + i % 8 * 153;
     const y = 81 + Math.floor(i / 8) * 153;
-    let tile = rect(x, y, size, size, '#192C46', 13);
-    tile += `<path fill="#DFEAF5" d="M${x} ${y+97}v-84q0-13 13-13h113q13 0 13 13v84z"/>`;
+    let tile = rect(x, y, size, size, v.c.stackTile, 13);
     const logoSize = tech.icon === 'amazonwebservices' || tech.icon === 'docker' ? 96 : 78;
     tile += stackLogo(tech.icon, x + (size - logoSize) / 2, y + (97 - logoSize) / 2, logoSize, logoSize, i);
-    tile += text(x + size / 2, y + 125, tech.name, Math.min(21, 131 / (.60 * tech.name.length)),
+    tile += text(x + size / 2, y + 118, tech.name, Math.min(21, 131 / (.60 * tech.name.length)),
       '#FFFFFF', { anchor: 'middle', bold: true });
     body += anim(tile, i / entries.length * 1450, 'flip');
   }
