@@ -72,3 +72,45 @@ export function mosaic(sample, x, y, size, palette) {
   }
   return `<g transform="translate(${x} ${y}) scale(${size / resolution})" fill="currentColor" stroke="currentColor" stroke-width=".12" stroke-linejoin="round">${waves.join('')}</g>`;
 }
+
+// Rasterize the sampled squares together so browser antialiasing cannot put
+// theme-colored seams through the fine lettering at README display sizes.
+export async function badgeArtwork(file) {
+  const cells = 144, tile = 4, width = cells * tile;
+  const samples = await sharp(at(file)).rotate().toColourspace('srgb').ensureAlpha()
+    .resize(cells, cells, { fit: 'contain', background: '#00000000' }).raw().toBuffer();
+  const raw = { width, height: width, channels: 4 };
+  const pixels = Buffer.alloc(width * width * 4);
+  for (let y = 0; y < width; y++) {
+    for (let x = 0; x < width; x++) {
+      const pos = (y * width + x) * 4;
+      const src = (Math.floor(y / tile) * cells + Math.floor(x / tile)) * 4;
+      samples.copy(pixels, pos, src, src + 4);
+      const corner = (x % tile === 0 || x % tile === tile - 1) && (y % tile === 0 || y % tile === tile - 1);
+      if (corner) pixels[pos + 3] = Math.round(pixels[pos + 3] * .85);
+    }
+  }
+  const png = await sharp(pixels, { raw }).png().toBuffer();
+  // Move a staircase across the mask in single-cell increments.
+  const shutter = 'M0 0H324V144H-48' + 'v-3h1'.repeat(48) + 'Z';
+  return `<svg x="104" y="20" width="202" height="202" viewBox="0 0 144 144" overflow="hidden">
+<defs>
+  <image id="badge" width="144" height="144" href="data:image/png;base64,${png.toString('base64')}"/>
+  <mask id="reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="144" height="144">
+    <rect width="144" height="144" fill="white"/><path class="shutter" fill="black" d="${shutter}"/>
+  </mask>
+  <mask id="outline" style="mask-type:alpha"><use href="#badge"/></mask>
+  <linearGradient id="shine"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".23"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.shutter,.gloss{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .shutter{opacity:1;animation:uncover 12s infinite}
+  .gloss{animation:shine 12s ease-in-out infinite}
+}
+@keyframes uncover{0%,1%{transform:translateX(0);animation-timing-function:steps(192,end)}16%,85%{transform:translateX(192px);animation-timing-function:steps(192,end)}96%,100%{transform:translateX(0)}}
+@keyframes shine{0%,18%{transform:translateX(0);opacity:0}20%{opacity:1}35%,100%{transform:translateX(200px);opacity:0}}
+</style>
+<g mask="url(#reveal)"><use href="#badge"/><g mask="url(#outline)"><rect class="gloss" x="-52" width="48" height="144" fill="url(#shine)"/></g></g>
+</svg>`;
+}

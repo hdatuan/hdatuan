@@ -45,9 +45,7 @@ function corners(x, y, w, h, color) {
 
 export function header(v, config, avatar) {
   const { c, text } = v;
-  let body = rect(27, 18, 33, 32, c.accent, 5) + icon('terminal', 33, 24, 21, c.card);
-  body += text(76, 41, config.username + ' / README.md', 18, c.text);
-  body += icon('branch', 1158, 24, 19, c.secondary) + text(1189, 41, 'main', 18, c.secondary);
+  let body = text(32, 44, v.prompt, 26, c.text, { bold: true });
   body += line(1, 67, 1279, 67, c.border);
   body += rect(43, 92, 292, 294, c.card, 4) + corners(43, 92, 292, 294, c.squares[2]);
   const step = 6.9;
@@ -69,7 +67,7 @@ export const logRows = about => about.map(entry => ({ ...entry, lines: wrap(entr
 export const logHeight = rows => 131 + rows.reduce((height, row) => height + 48 + (row.lines.length - 1) * 25, 0);
 export function about(v, rows) {
   const { c, text } = v;
-  let body = v.heading('About', 'branch', '$ git log --graph');
+  let body = v.heading();
   let y = 128;
   const last = v.height - 51 - (rows.at(-1).lines.length - 1) * 25;
   body += anim(line(45, y, 45, last, c.squares[2], 3), 120, 'draw');
@@ -88,14 +86,15 @@ export function about(v, rows) {
 
 export function stack(v, entries) {
   const { c, text } = v;
-  let body = v.heading('Stack', 'stack');
+  let body = v.heading();
   const size = 139;
   for (const [i, tech] of entries.entries()) {
     const x = 35 + i % 8 * 153;
     const y = 81 + Math.floor(i / 8) * 153;
     let tile = rect(x, y, size, size, c.card, 7, c.border);
     tile += rect(x + 1, y + 1, size - 2, 4, c.squares[0], 1);
-    tile += icon(tech.icon, x + 46, y + 24, 47, i % 3 === 1 ? c.text : c.accent);
+    tile += rect(x + 36, y + 14, 67, 67, '#192C46', 7);
+    tile += icon(tech.icon, x + 46, y + 24, 47, '#FFFFFF');
     tile += text(x + size / 2, y + 110, tech.name, Math.min(19, 130 / (.60 * tech.name.length)),
       c.text, { anchor: 'middle', bold: true });
     body += anim(tile, i / entries.length * 1450, 'flip');
@@ -103,11 +102,10 @@ export function stack(v, entries) {
   return body;
 }
 
-export function certificate(v, cert, pixels) {
+export function certificate(v, cert, artwork) {
   const { c, text } = v;
   let body = corners(26, 24, 358, 196, c.border);
-  body += mosaic(pixels, 104, 20, 202, c.ink);
-  if (cert.url) body += icon('arrow', 355, 31, 18, c.secondary);
+  body += artwork;
   body += line(26, 239, 384, 239, c.border);
   const aws = cert.name.startsWith('AWS Certified ');
   const name = (aws ? cert.name.slice(14) : cert.name).replace(' – ' + cert.level, '');
@@ -133,41 +131,20 @@ function tagsFor(tags, available) {
   });
 }
 
-export function projectLayout(project, width, language) {
-  const wide = width > 630;
-  const name = wrap(project.name, wide ? 45 : 29);
-  const description = wrap(project.description, wide ? 72 : 48);
-  const languageSpace = language ? language.length * 10.8 + 40 : 0;
-  const tags = tagsFor(project.tags, width - 66 - Math.max(wide ? 334 : 0, languageSpace));
+export function projectLayout(project, width) {
+  const available = width - 66;
+  const name = wrap(project.name, Math.floor(available / (30 * .60)));
+  const description = wrap(project.description, Math.floor(available / (19 * .60)));
+  const tags = tagsFor(project.tags, available);
   const tagsY = 128 + (name.length - 1) * 32 + description.length * 27;
-  return { wide, name, description, tags, tagsY, height: tagsY + (tags.at(-1)?.y ?? 0) + 65 };
+  return { name, description, tags, tagsY, height: tagsY + (tags.at(-1)?.y ?? 0) + 65 };
 }
 
-// A small topology diagram represents the two scaling layers of the featured EKS project.
-function projectDiagram(c) {
-  let result = '';
-  const columns = [[64], [35, 93], [18, 49, 79, 110]];
-  for (const [level, rows] of columns.entries()) {
-    const x = level * 81;
-    for (const [i, y] of rows.entries()) {
-      if (level) {
-        const previous = columns[level - 1][Math.floor(i / 2)];
-        result += `<path d="M${x - 81} ${previous}h41V${y}H${x}" fill="none" stroke="${c.squares[2]}" stroke-width="2"/>`;
-      }
-      const side = level === 2 ? 11 : level === 1 ? 17 : 23;
-      result += anim(rect(x - side / 2, y - side / 2, side, side, c.squares[level === 0 ? 4 : 3], 2), level * 200 + i * 90);
-    }
-  }
-  return result;
-}
-
-export function project(v, entry, layout, language) {
-  const { c, text, width } = v;
+export function project(v, entry, layout) {
+  const { c, text } = v;
   const flag = { completed: 'Completed', 'in-development': 'In development' }[entry.status] ?? entry.status;
   const owner = new URL(entry.url).pathname.split('/')[1];
-  let body = icon('repo', 31, 25, 24, c.accent) +
-    text(69, 44, [owner, entry.featured ? 'Featured' : null, flag].filter(Boolean).join(' / '), 17, c.secondary);
-  body += icon('arrow', width - 59, 26, 25, c.accent);
+  let body = text(32, 44, [owner, entry.featured ? 'Featured' : null, flag].filter(Boolean).join(' / '), 17, c.secondary);
   layout.name.forEach((label, i) => { body += text(32, 94 + i * 32, label, 30, c.text, { bold: true }); });
   const descY = 136 + (layout.name.length - 1) * 32;
   layout.description.forEach((label, i) => { body += text(33, descY + 27 * i, label, 19, c.secondary); });
@@ -175,11 +152,6 @@ export function project(v, entry, layout, language) {
     const x = 33 + tag.x, y = layout.tagsY + 17 + tag.y;
     body += rect(x, y, tag.width, 29, c.squares[0], 4) + text(x + 12, y + 20, tag.label, 16, c.text);
   }
-  if (language) {
-    const x = width - 34 - language.length * 10.8;
-    body += rect(x - 19, v.height - 36, 10, 10, c.accent, 5) + text(x, v.height - 26, language, 18, c.secondary);
-  }
-  if (layout.wide) body += moved(990, (v.height - 128) / 2, projectDiagram(c));
   return body;
 }
 
@@ -191,7 +163,7 @@ export function button(v, link) {
 
 export function footer(v) {
   const { c, text } = v;
-  let body = icon('terminal', 33, 29, 24, c.accent) + text(72, 49, 'git push origin main', 19, c.text);
+  let body = text(32, 49, v.prompt, 19, c.text);
   for (let i = 0; i < 31; i++) body += anim(rect(362 + i * 17, 34, 13, 13, c.squares[1 + Math.min(3, Math.floor(i / 8))], 2), i * 40, 'drop');
   body += anim(text(1244, 49, 'Everything up-to-date', 19, c.secondary, { anchor: 'end' }), 1500);
   return body;

@@ -1,5 +1,5 @@
 import sharp from 'sharp';
-import { readJson, save, json, projectKey } from './io.mjs';
+import { readJson, save, json } from './io.mjs';
 
 const token = process.env.GITHUB_TOKEN;
 if (!token) {
@@ -8,7 +8,7 @@ if (!token) {
 }
 
 const config = await readJson('profile/config.json');
-async function query(document, variables, allowMissing = false) {
+async function query(document, variables) {
   const response = await fetch('https://api.github.com/graphql', {
     method: 'POST',
     headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
@@ -17,9 +17,7 @@ async function query(document, variables, allowMissing = false) {
   });
   if (!response.ok) throw new Error('GitHub GraphQL HTTP ' + response.status);
   const { data, errors = [] } = await response.json();
-  for (const error of errors) {
-    if (!(allowMissing && error.type === 'NOT_FOUND')) throw new Error(error.message);
-  }
+  if (errors.length) throw new Error(errors.map(error => error.message).join('\n'));
   return data;
 }
 
@@ -85,16 +83,6 @@ for (const repo of repos.values()) {
   repositories.push({ id: repo.id, name: repo.nameWithOwner, owned, fork: repo.isFork, languages: bytes });
 }
 
-const projectLanguages = {};
-for (const project of config.projects) {
-  const key = projectKey(project);
-  const [owner, name] = key.split('/');
-  const { repository } = await query(`query($owner:String!,$name:String!) {
-    repository(owner:$owner,name:$name) { visibility primaryLanguage { name } }
-  }`, { owner, name }, true);
-  projectLanguages[key] = repository?.visibility === 'PUBLIC' ? repository.primaryLanguage?.name ?? null : null;
-}
-
 const collection = user.contributionsCollection;
 const from = collection.startedAt.slice(0, 10);
 const to = collection.endedAt.slice(0, 10);
@@ -103,7 +91,7 @@ const days = collection.contributionCalendar.weeks.flatMap(week => week.contribu
 if (!days.length) throw new Error('GitHub returned an empty contribution calendar.');
 
 const snapshot = {
-  username: login, from, to, days, repositories, projectLanguages,
+  username: login, from, to, days, repositories,
   stats: {
     commits: collection.totalCommitContributions, prs: collection.totalPullRequestContributions,
     issues: collection.totalIssueContributions, stars, repos: repositories.length
@@ -115,6 +103,5 @@ if (config.avatar.source === 'github') {
   if (!photo.ok) throw new Error('GitHub avatar HTTP ' + photo.status);
   await save(config.avatar.file, await sharp(Buffer.from(await photo.arrayBuffer())).png().toBuffer());
 }
-await save('profile/assets/project-languages.json', json(projectLanguages));
 await save('profile/data/github.json', json(snapshot));
 console.log(`Fetched ${days.length} calendar days and ${repositories.length} distinct public repositories.`);

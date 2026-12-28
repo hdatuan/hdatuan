@@ -4,7 +4,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg">
-  <img src="./profile/cards/header-light.svg" alt="HDATUAN · Aspiring DevOps Engineer | Cloud Engineer · University of Information Technology, VNU-HCM · Vietnam" width="100%">
+  <img src="./profile/cards/header-light.svg" alt="$ cat hdatuan/README.md · HDATUAN · Aspiring DevOps Engineer | Cloud Engineer · University of Information Technology, VNU-HCM · Vietnam" width="100%">
 </picture>
 </p>
 
@@ -12,7 +12,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg">
-  <img src="./profile/cards/about-light.svg" alt="About · feat: exploring Platform Engineering and cloud-native infrastructure (Present) · chore: preparing for AWS certifications and CKA (2026) · feat: building DevSecOps pipelines and Kubernetes projects (2026) · init: started my journey in IT and infrastructure (2024)" width="100%">
+  <img src="./profile/cards/about-light.svg" alt="$ git log --graph · About · feat: exploring Platform Engineering and cloud-native infrastructure (Present) · chore: preparing for AWS certifications and CKA (2026) · feat: building DevSecOps pipelines and Kubernetes projects (2026) · init: started my journey in IT and infrastructure (2024)" width="100%">
 </picture>
 </p>
 
@@ -20,7 +20,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg">
-  <img src="./profile/cards/stack-light.svg" alt="Stack · AWS, Terraform, Docker, Kubernetes, Helm, GitHub Actions, Jenkins, Argo CD, Prometheus, Grafana, Python, Bash, Kafka, Ansible, Nginx, Linux" width="100%">
+  <img src="./profile/cards/stack-light.svg" alt="$ ls tech-stack/ · Stack · AWS, Terraform, Docker, Kubernetes, Helm, GitHub Actions, Jenkins, Argo CD, Prometheus, Grafana, Python, Bash, Kafka, Ansible, Nginx, Linux" width="100%">
 </picture>
 </p>
 
@@ -28,7 +28,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/certifications-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/certifications-light.svg">
-  <img src="./profile/cards/certifications-light.svg" alt="Certifications" width="100%">
+  <img src="./profile/cards/certifications-light.svg" alt="$ ls certifications/" width="100%">
 </picture>
 </p>
 
@@ -54,7 +54,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-light.svg">
-  <img src="./profile/cards/projects-light.svg" alt="Projects" width="100%">
+  <img src="./profile/cards/projects-light.svg" alt="$ ls projects/" width="100%">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <a href="https://github.com/4recr-uit/eks-twolevel-autoscaling"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4recr-uit-eks-twolevel-autoscaling-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4recr-uit-eks-twolevel-autoscaling-light.svg">
-  <img src="./profile/cards/project-4recr-uit-eks-twolevel-autoscaling-light.svg" alt="eks-twolevel-autoscaling · Two-level autoscaling for event-driven microservices on Amazon EKS using KEDA and Karpenter. · Python · Amazon EKS · KEDA · Karpenter" width="100%">
+  <img src="./profile/cards/project-4recr-uit-eks-twolevel-autoscaling-light.svg" alt="eks-twolevel-autoscaling · Two-level autoscaling for event-driven microservices on Amazon EKS using KEDA and Karpenter. · Amazon EKS · KEDA · Karpenter" width="100%">
 </picture></a>
 </p>
 
@@ -88,6 +88,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg">
-  <img src="./profile/cards/footer-light.svg" alt="git push origin main · Everything up-to-date" width="100%">
+  <img src="./profile/cards/footer-light.svg" alt="$ git push origin main · Everything up-to-date" width="100%">
 </picture>
 </p>

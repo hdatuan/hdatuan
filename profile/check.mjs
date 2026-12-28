@@ -17,10 +17,12 @@ for (const name of files) {
       assert.equal(tag.uri, 'http://www.w3.org/2000/svg');
       root = false;
     }
-    assert(!['script', 'foreignObject', 'image', 'animate', 'animateTransform', 'set'].includes(tag.local), name);
+    assert(!['script', 'foreignObject', 'animate', 'animateTransform', 'set'].includes(tag.local), name);
     for (const attr of Object.values(tag.attributes)) {
       assert(!attr.local.startsWith('on'), name);
-      if (attr.local === 'href') assert(attr.value.startsWith('#'), name);
+      if (attr.local === 'href' && tag.local === 'image') {
+        assert(/^data:image\/png;base64,iVBORw0KGgo[A-Za-z0-9+/]+=*$/.test(attr.value), name);
+      } else if (attr.local === 'href') assert(attr.value.startsWith('#'), name);
     }
   });
   xml.write(source).close();

@@ -39,7 +39,7 @@ export function languageShares(bytes) {
 
 export function stats(v, data) {
   const { c, text } = v;
-  let body = v.heading('GitHub stats', 'bars');
+  let body = v.heading();
   body += text(32, 88, 'Activity · ' + data.from + ' to ' + data.to, 16, c.secondary);
   const metrics = [['Commits', 'commits'], ['PRs', 'prs'], ['Issues', 'issues'], ['Stars', 'stars'], ['Repos', 'repos']];
   const max = Math.max(1, ...Object.values(data.stats));
@@ -64,7 +64,7 @@ export function stats(v, data) {
 
 export function languages(v, shares) {
   const { c, text } = v;
-  let body = v.heading('Languages', 'grid');
+  let body = v.heading();
   body += text(32, 88, 'Repository language sizes by bytes', 16, c.secondary);
   const palette = [c.squares[4], c.squares[3], c.squares[2], c.squares[1], c.secondary];
   let cell = 0;
@@ -89,7 +89,7 @@ export function streak(v, data) {
   const { days } = data;
   const { current, longest } = streaks(days, data.to);
   const start = days[0], end = days.at(-1);
-  let body = v.heading('Contribution streak', 'calendar', 'UTC');
+  let body = v.heading('UTC');
   const weekday0 = start.weekday;
   const cols = Math.floor((dayNumber(end.date) - dayNumber(start.date) + weekday0) / 7) + 1;
   const step = Math.min(15, 799 / cols), graphX = 71, graphY = 119;

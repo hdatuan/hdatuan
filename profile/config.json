@@ -1,5 +1,16 @@
 {
   "username": "hdatuan",
+  "commands": {
+    "header": "cat {username}/README.md",
+    "about": "git log --graph",
+    "stack": "ls tech-stack/",
+    "certifications": "ls certifications/",
+    "projects": "ls projects/",
+    "stats": "cat github-stats.json",
+    "languages": "cat languages.json",
+    "streak": "cat contribution-streak.json",
+    "footer": "git push origin main"
+  },
   "name": "HDATUAN",
   "role": "DevOps Engineer | Cloud Engineer",
   "roleLabel": "Aspiring",
