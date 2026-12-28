@@ -13,6 +13,8 @@
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "6.0.1",
+    "@iconify-json/devicon": "1.2.96",
+    "@iconify-json/logos": "1.2.21",
     "sharp": "0.35.6",
     "simple-icons": "16.42.0",
     "subset-font": "2.10.0"
