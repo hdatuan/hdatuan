@@ -70,7 +70,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg">
-  <img src="./profile/cards/stats-light.svg" alt="$ cat github-stats.json · GitHub stats, 2025-12-28 to 2026-12-30 · 430 commits, 53 prs, 0 issues, 0 stars, 13 repos" width="49%">
+  <img src="./profile/cards/stats-light.svg" alt="$ cat github-stats.json · GitHub stats, 2025-12-28 to 2026-12-31 · 430 commits, 53 prs, 0 issues, 0 stars, 13 repos" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
@@ -83,7 +83,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-  <img src="./profile/cards/streak-light.svg" alt="$ cat contribution-streak.json · Contribution calendar and streaks · 2025-12-28 to 2026-12-30" width="100%">
+  <img src="./profile/cards/streak-light.svg" alt="$ cat contribution-streak.json · Contribution calendar and streaks · 2025-12-28 to 2026-12-31" width="100%">
 </picture>
 </p>
 
